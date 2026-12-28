@@ -31,4 +31,18 @@ URL-REGEX,^https://example\.com/ads/
 
 ## 规则文件
 
-- `X.lsr` — X / Twitter，订阅时选代理策略
+<!-- BEGIN GENERATED: 规则文件表（勿手动编辑） -->
+
+| 文件 | 名称 | 说明 | 订阅策略 | 规则数 | 订阅链接 |
+|---|---|---|---|---|---|
+| `X.lsr` | X / Twitter | X 主站、图片视频、短链接与 Grok | 全球手动策略（代理） | 6 | [raw](https://raw.githubusercontent.com/rowanplum/loon-rules/main/X.lsr) |
+
+<!-- END GENERATED -->
+
+## 怎么加新分类
+
+1. 复制 `template.lsr.example`，改名为 `服务名.lsr`
+2. 改文件头部的名称、说明、策略三行注释，再往下写规则
+3. 提交推送即可，README 的规则表会由 GitHub Actions 自动更新，不用手动改
+
+改已有分类也一样：只改对应的 `.lsr` 文件，说明和规则数会自动同步到上面的表格。

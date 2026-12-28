@@ -1,9 +1,10 @@
-# X / Twitter
+# 名称: X / Twitter
+# 说明: X 主站、图片视频、短链接与 Grok
+# 策略: 全球手动策略（代理）
+
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,t.co
-
-# Grok
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
