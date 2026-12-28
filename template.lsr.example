@@ -1,5 +1,0 @@
-# 名称: 服务名
-# 说明: 一句话说明这个分类包含什么
-# 策略: 全球手动策略（代理）/ DIRECT（直连）/ REJECT（拦截）三选一
-
-DOMAIN-SUFFIX,example.com
