@@ -1,34 +1,34 @@
 # loon-rules
 
-Personal Loon rule sets. Each `.lsr` file is one category; the policy is chosen in Loon when subscribing.
+个人 Loon 分流规则集。每个 `.lsr` 文件是一个分类，策略在 Loon 里订阅时统一指定，文件里不写策略。
 
-## Format
+## 格式
 
-One rule per line, no policy in the file. Lines starting with `#` are comments.
+一行一条规则，`类型,值`。`#` 开头的是注释。
 
 ```text
-# Domain and all subdomains (most common)
+# 域名及全部子域名（最常用）
 DOMAIN-SUFFIX,example.com
 
-# Exact domain only
+# 只匹配这一个域名
 DOMAIN,www.example.com
 
-# Domain contains keyword
+# 域名包含关键词
 DOMAIN-KEYWORD,example
 
-# IP range (add no-resolve to avoid local DNS lookup)
+# IP 段（no-resolve 表示不为它在本地查 DNS）
 IP-CIDR,1.2.3.0/24,no-resolve
 IP-CIDR6,2001:db8::/32,no-resolve
 
-# Country / ASN
+# 国家 / ASN
 GEOIP,CN
 IP-ASN,4134
 
-# User-Agent / URL regex
+# 按 App 标识 / URL 正则
 USER-AGENT,SomeApp*
 URL-REGEX,^https://example\.com/ads/
 ```
 
-## Files
+## 规则文件
 
-- `X.lsr` — X / Twitter, subscribe with proxy policy
+- `X.lsr` — X / Twitter，订阅时选代理策略
