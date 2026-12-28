@@ -1,17 +1,32 @@
 # loon-rules
 
-个人 Loon 分流规则集。每个 `.lsr` 文件是一个分类，在 Loon 里订阅时自己选策略。
+个人 Loon 分流规则集。
 
-格式：一行一条，`类型,值`，文件里不写策略。
+## 格式
 
 ```text
+# 域名及全部子域名（最常用）
 DOMAIN-SUFFIX,example.com
+
+# 只匹配这一个域名
 DOMAIN,www.example.com
+
+# 域名包含关键词
 DOMAIN-KEYWORD,example
+
+# IP 段（no-resolve 表示不为它在本地查 DNS）
 IP-CIDR,1.2.3.0/24,no-resolve
+IP-CIDR6,2001:db8::/32,no-resolve
+
+# 国家 / ASN
 GEOIP,CN
+IP-ASN,4134
+
+# 按 App 标识 / URL 正则
+USER-AGENT,SomeApp*
+URL-REGEX,^https://example\.com/ads/
 ```
 
 ## 规则文件
 
-- `X.lsr` — X / Twitter（含 Grok）
+- `X.lsr` — X/Grok · [一键导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Frowanplum%2Floon-rules%2Fmain%2FX.lsr)
