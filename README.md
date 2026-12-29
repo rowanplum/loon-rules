@@ -29,4 +29,7 @@ URL-REGEX,^https://example\.com/ads/
 
 ## 规则文件
 
-- `X.lsr` — X/Grok · [一键导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Frowanplum%2Floon-rules%2Fmain%2FX.lsr)
+| 规则文件 | 说明 | 导入 |
+| :--- | :--- | :--- |
+| [`Meta.lsr`](./Meta.lsr) | Meta 全家桶（Facebook / Instagram / WhatsApp / Threads / Muse 等） | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Frowanplum%2Floon-rules%2Fmain%2FMeta.lsr) |
+| [`X.lsr`](./X.lsr) | X / Grok（含 Grok Build） | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Frowanplum%2Floon-rules%2Fmain%2FX.lsr) |
